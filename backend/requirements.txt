@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+reportlab
+python-dotenv
+httpx
+neo4j
+requests
+python-multipart
